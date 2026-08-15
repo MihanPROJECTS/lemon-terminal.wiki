@@ -1,0 +1,1 @@
+To start using Lemon terminal, you need to download the appropriate version from the repositories and launch it using commands such as `sudo apt update && sudo apt install Lemon-terminal`.
